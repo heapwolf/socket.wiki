@@ -8,6 +8,7 @@ List of features and support for the initial v1.0 release.
 - Generate nightly builds (https://github.com/socketsupply/socket/issues/85)
 - `ssc build` uses static libs on all platforms (https://github.com/socketsupply/socket/issues/86)
 - Document the ssc IPC API (https://github.com/socketsupply/socket/issues/87)
+- Native API
 
 
 ## Roadmap Details
