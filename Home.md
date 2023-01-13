@@ -2,7 +2,7 @@ List of features and support for the initial v1.0 release.
 
 ## Roadmap Overview
 
-- `socket-sdk` API Support
+- `socket-api` Support
 - `ssc deploy`
 - Install via npm (https://github.com/socketsupply/socket/issues/90)
 - Generate nightly builds (https://github.com/socketsupply/socket/issues/85)
@@ -13,6 +13,6 @@ List of features and support for the initial v1.0 release.
 
 ## Roadmap Details
 
-### `socket-sdk` API Support
+### `socket-api` Support
 
-Support the full `socket-sdk` API across all supported platforms as documented in https://github.com/socketsupply/socket-api.
+Support the full `socket-api` across all supported platforms as documented in https://github.com/socketsupply/socket-api.
