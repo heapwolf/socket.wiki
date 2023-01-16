@@ -9,6 +9,7 @@ List of features and support for the initial v1.0 release.
 - `ssc build` uses static libs on all platforms (https://github.com/socketsupply/socket/issues/86)
 - Document the ssc IPC API (https://github.com/socketsupply/socket/issues/87)
 - Native API
+- `ssc update` (https://github.com/socketsupply/socket/issues/2)
 
 
 ## Roadmap Details
